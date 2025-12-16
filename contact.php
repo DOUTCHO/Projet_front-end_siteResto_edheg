@@ -51,7 +51,9 @@
 
         <!-- ---------------------------formulaire----------------------- -->
 
-        <form id="form-contact" class="centrer-en-colonne-contact" action="" method="post">
+        <div id="message-succes"></div>
+
+        <form id="form-contact" class="centrer-en-colonne-contact" action="traitement_contact.php" method="post">
 
             <h5>FORMULAIRE</h5>
 
