@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Food+</title>
+    <!-- --------------------liens css---------------------- -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
+    <!-- --------------------liens css---------------------- -->
+</head>
+<body>
+
+    <!-- ---------------------------header----------------------- -->
+    <header>
+        <div class="conteneur-header">
+            <div class="logo">
+                <img src="assets/images/logo.png" alt="logo">
+            </div>
+
+            <!-- Bouton hamburger (affiché seulement sur mobile) -->
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <div class="mobile-menu">
+                
+                <nav>
+                    <ul>
+                        <li><a href="#">Accueil</a></li>
+                        <li><a href="apropos.html">A propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                    
+                    <div class="conteneur-panier">
+                        <div class="panier">
+                            <a href=""><i class="fa-solid fa-cart-shopping"></i></a>
+                            <span>2</span>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <!-- ---------------------------fin header----------------------- -->
+
+    <!-- ---------------------------main----------------------- -->
+
+    <main>
+
+        <section class="heros">
+            <div class="carrousel">
+                <div class="ruban">
+                    <div class="diapositive"><img src="assets/images/image1.png" /></div>
+                    <div class="diapositive"><img src="assets/images/image2.png" /></div>
+                    <div class="diapositive"><img src="assets/images/image3.png" /></div>
+                </div>
+
+                <button class="bouton-gauche">❮</button>
+                <button class="bouton-droite">❯</button>
+
+                <div class="points">
+                    <span class="point actif"></span>
+                    <span class="point"></span>
+                    <span class="point"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="identite">
+            <div class="image-identite">
+
+                <img src="assets/images/image-identite.png" alt="">
+
+            </div>
+
+            <div class="card-identite">
+                <h3 class="titre-identite">Qui Sommes-nous ?</h3>
+                <p class="texte-identite">
+                    Chez La Table Enchantée, nous célébrons les saveurs ivoiriennes avec passion et créativité. 
+                    Chaque plat est une invitation à découvrir la richesse de notre culture culinaire.
+                </p>
+
+                <button class="bouton-identite">En savoir plus</button>
+            </div>
+        </section>
+
+        <section class="nourritures">
+            <div class="titre-section">
+                <img src="assets/images/fluent_food-28-filled.png" alt="icone couvercle">
+                <h2>MENU</h2>
+                <img src="assets/images/fluent_food-28-filled-inverse.png" alt="icone couvercle">
+            </div>
+
+            <!-- ENTRÉES -->
+            <div class="categorie section-entree">
+                <div class="categorie-header">
+                    <h3>~  Entrée  ~</h3>
+                    <div class="fleche-scroll">
+                        <i class="fa-solid fa-arrow-left fleche left" data-cible="entree"></i>
+                        <i class="fa-solid fa-arrow-right fleche right" data-cible="entree"></i>
+                    </div>
+                </div>
+
+                <div class="ligne-cards entree">
+                    <div class="card">
+                        <img src="assets/images/croquette.png" alt="">
+                        <button class="bouton-panier">Ajouter au panier</button>
+                        <h5>Croquette</h5>
+                        <span>10 000 FCFA</span>
+                    </div>
+
+                    <div class="card">
+                        <img src="assets/images/salade_de_legumes.png" alt="">
+                        <button class="bouton-panier">Ajouter au panier</button>
+                        <h5>Salade de Légumes</h5>
+                        <span>10 000 FCFA</span>
+                    </div>
+
+                    <div class="card">
+                        <img src="assets/images/salade_de_fruit.png" alt="">
+                        <button class="bouton-panier">Ajouter au panier</button>
+                        <h5>Salade de Fruits</h5>
+                        <span>10 000 FCFA</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PLATS PRINCIPAUX -->
+            <div class="categorie">
+                <div class="categorie-header">
+                    <h3>~  Plats Principaux  ~</h3>
+                    <div class="fleche-scroll">
+                        <i class="fa-solid fa-arrow-left fleche left" data-cible="plats_principaux"></i>
+                        <i class="fa-solid fa-arrow-right fleche right" data-cible="plats_principaux"></i>
+                    </div>
+                </div>
+
+                <div class="ligne-cards plats_principaux">
+                    <div class="card">
+                        <img src="assets/images/alloco.png" alt="">
+                        <button class="bouton-panier">Ajouter au panier</button>
+                        <h5>Alloco</h5>
+                        <span>10 000 FCFA</span>
+                    </div>
+
+                    <div class="card">
+                        <img src="assets/images/garba.png" alt="">
+                        <button class="bouton-panier">Ajouter au panier</button>
+                        <h5>Garba</h5>
+                        <span>10 000 FCFA</span>
+                    </div>
+
+                    <div class="card">
+                        <img src="assets/images/porc.png" alt="">
+                        <button class="bouton-panier">Ajouter au panier</button>
+                        <h5>Porc Sauté</h5>
+                        <span>10 000 FCFA</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DESSERTS -->
+            <div class="categorie section-dessert">
+                <div class="categorie-header">
+                    <h3>~  Desserts  ~</h3>
+                    <div class="fleche-scroll">
+                        <i class="fa-solid fa-arrow-left fleche left" data-cible="desserts"></i>
+                        <i class="fa-solid fa-arrow-right fleche right" data-cible="desserts"></i>
+                    </div>
+                </div>
+
+                <div class="ligne-cards desserts">
+                    <div class="card">
+                        <img src="assets/images/degue.png" alt="">
+                        <button class="bouton-panier">Ajouter au panier</button>
+                        <h5>Dêguê</h5>
+                        <span>10 000 FCFA</span>
+                    </div>
+
+                    <div class="card">
+                        <img src="assets/images/yaourt_grotto.png" alt="">
+                        <button class="bouton-panier">Ajouter au panier</button>
+                        <h5>Yaourt Grotto</h5>
+                        <span>10 000 FCFA</span>
+                    </div>
+
+                    <div class="card">
+                        <img src="assets/images/salade_de_fruit.png" alt="">
+                        <button class="bouton-panier">Ajouter au panier</button>
+                        <h5>Salade de Fruits</h5>
+                        <span>10 000 FCFA</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+
+        <!-- ---------------------------section avis clients----------------------- -->
+
+        <section class="avisClients autoLayoutConteneur">
+
+            <div class="titre-section">
+                <img src="assets/images/fluent_food-28-filled.png" alt="icone couvercle">
+                <h2>AVIS CLIENTS</h2>
+                <img src="assets/images/fluent_food-28-filled-inverse.png" alt="icone couvercle">
+            </div>
+
+            <div class="liste-avis autoLayoutContenant">
+                <div class="carte-avis">
+                    <div class="photo-client">
+                        <img src="assets/images/avis_personne_1.png" alt="photo du client">
+                    </div>
+                    <div class="texte-avis">
+                        <h5>Emmanuel Dubois</h5>
+                        <p>“ Délicieux “</p>
+                    </div>
+                    <div class="note-avis">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                
+                    </div>
+                </div>
+                <div class="carte-avis">
+                    <div class="photo-client">
+                        <img src="assets/images/avis_personne_1.png" alt="photo du client">
+                    </div>
+                    <div class="texte-avis">
+                        <h5>Bobb larousse</h5>
+                        <p>“ J’ai aimé “</p>
+                    </div>
+                    <div class="note-avis">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="carte-avis">
+                    <div class="photo-client">
+                        <img src="assets/images/avis_personne_3.png" alt="photo du client">
+                    </div>
+                    <div class="texte-avis">
+                        <h5>Angela Riks</h5>
+                        <p>“ Rien à dire. Juste merveilleux “</p>
+                    </div>
+                    <div class="note-avis">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="conteneur-btn-plus">
+                    <div class="btn plus">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ---------------------------fin section avis clients----------------------- -->
+
+    </main>
+
+    <!-- ---------------------------fin main----------------------- -->
+
+    <!-- ---------------------------footer----------------------- -->
+
+    <footer>
+        <div class="conteneur-footer">
+            <div class="info-footer">
+                <div class="reseauxSociaux">
+                    <h5>Réseaux Sociaux</h5>
+                    <div class="boxSocial alignCenter">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <span>resto_food+</span>
+                    </div>
+                    <div class="boxSocial alignCenter">
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                        <span>resto_food+</span>
+                    </div>
+                </div>
+
+                <div class="horaires">
+                    <h5>Horaires d'ouverture</h5>
+
+                    <div class="jrOuvrable alignCenter">
+                        <i class="fa-regular fa-clock"></i>
+                        <span>Lundi - Vendredi: 10h - 22h</span>
+                    </div>
+                    <div class="weekend alignCenter">
+                        <i class="fa-regular fa-clock"></i>
+                        <span>Samedi - Dimanche: 10h - 23h</span>
+                    </div>
+
+                </div>
+
+                <div class="contactFooter">
+                    <h5>Contactez-nous</h5>
+                    <div class="tel alignCenter">
+                        <a href="#"><i class="fa-solid fa-phone"></i></a>
+                        <span>+225 07 07 39 98 30</span>
+                    </div>
+
+                    <div class="email alignCenter">
+                        <a href="#"><i class="fa-regular fa-envelope"></i></a>
+                        <span>restofood+@gmail.com</span>
+                    </div>
+                        
+                    <div class="localisation alignCenter">
+                        <a href="#"><i class="fa-solid fa-location-dot"></i></a>
+                        <span>Cocody, Attoban</span>
+                    </div>
+
+                </div>
+                
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#">Accueil</a></li>
+                    <li><a href="apropos.html">À propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="copyright">
+                <p>copyright © 2025 Tout droits réservés</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ---------------------------fin footer----------------------- -->
+
+    <!-- --------------------------------------lien font awesome---------------------------- -->
+
+    <script src="https://kit.fontawesome.com/bdbd81ab6f.js" crossorigin="anonymous"></script>
+
+    <!-- --------------------------------------fin lien font awesome---------------------------- -->
+        <script src="https://kit.fontawesome.com/bdbd81ab6f.js" crossorigin="anonymous"></script>
+    <!-- --------------------------------------liens javascript---------------------------- -->
+
+    <script src="js/script.js"></script>
+    <script src="js/index.js"></script>
+
+    <!-- --------------------------------------fin liens javascript---------------------------- -->
+
+
+    
+</body>
+</html>

@@ -1,0 +1,171 @@
+body{
+    background-color: #fff4f575;
+}
+
+/* section heros cpntact*/
+.hero-contact{
+    width: 100%;
+    height: calc(100vh - 100px);
+    background-image: url("../assets/images/image_hero-contact.svg");
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+.texte-hero-contact{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    font-family: var(--poppins);
+    font-weight: 700;
+    font-size: clamp(2rem, 5vw, 4rem);
+    white-space: nowrap;
+}
+
+.hero-contact button{
+    position: absolute;
+    left: 48%;
+    top: 60%;
+    transform: translate(-50%, -50%);
+    margin: 2rem;
+    padding: 10px 20px;
+    width: 10rem;
+    font-size: 1.2rem;
+    background-color: #fd9730;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.hero-contact button:hover{
+    background-color: rgb(255, 255, 255);
+    color: var(--couleur-marron-pur);
+}
+/* FIN section heros cpntact*/
+
+/* Classes usuelles*/
+
+.centrer-en-colonne-contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+/* FIN Classes usuelles*/
+
+/* Formulaire de contact */
+
+#form-contact {
+    width: 70%;
+    border: 2px solid #D98A3B;
+    border-radius: 8px;
+    gap: 2rem;
+    margin: 2rem;
+    padding: 1rem;
+}
+
+.champs-contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 1rem;
+}
+
+form h5 {
+    width: 100%;
+    text-align: center;
+    color: var(--couleur-marron-pur);
+    margin-bottom: 1rem;
+    font-family: var(--poppins);
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid var(--couleur-texte-principale);
+    border-radius: 4px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus, textarea:hover {
+    outline: none;
+    border-color: var(--couleur-marron-pur);
+    box-shadow: 0 0 5px rgba(217, 138, 59, 0.5);
+}
+
+input:hover, input:focus{
+    border-color: transparent transparent var(--couleur-marron-pur) transparent;
+    border-bottom-width: 1.7px;
+}
+
+input::placeholder, textarea::placeholder {
+    color: var(--couleur-marron-pur);
+    transition: all 0.3s ease;
+}
+
+input:hover::placeholder, input:focus::placeholder {
+    transform: translateY(-10px);
+    color: var(--couleur-texte-header);
+    font-size: 15px;
+}
+
+input[type="text"]{
+    width: 40%;
+}
+textarea, input[type="email"], input[type="tel"] {
+    width: 82%;
+}
+
+textarea {
+    height: 120px;
+}
+
+button[type="submit"] {
+    background-color: var(--couleur-texte-header);
+    color: white;
+    font-family: var(--poppins);
+    width: 30%;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--couleur-fond-header);
+    box-shadow: 0 0 5px rgba(217, 138, 59, 0.856);
+    color: var(--couleur-marron-pur);
+    font-size: 17px;
+}
+
+/* FIN Formulaire de contact */
+
+/* maps-contact */
+
+.maps-contact{
+    width: 100%;
+    margin: 1px 10px;
+
+}
+
+.maps-contact iframe{
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* FIN maps-contact */

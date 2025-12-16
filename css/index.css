@@ -1,0 +1,418 @@
+/*----------------- heros------------------ */
+body{
+    background-color: var(--couleur-fond-header);
+}
+.carrousel {
+    position: relative;
+    width: 100%;
+    max-width: 1280px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 15px;
+    background: var(--couleur-texte-header);
+}
+
+.ruban {
+    display: flex;
+    transition: transform 0.6s ease;
+}
+
+.diapositive {
+    min-width: 100%;
+}
+
+.diapositive img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+.bouton-gauche,
+.bouton-droite {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 3rem;
+    padding: 10px 15px;
+    cursor: pointer;
+    height: 100%;
+    width: 10%;
+    align-content: center;
+    transition: all .3s ease;
+}
+
+.bouton-gauche { left: 0; }
+.bouton-droite { right: 0; }
+
+.bouton-gauche:hover,
+.bouton-droite:hover {
+    background-color: rgba(0,0,0,0.6);
+}
+
+
+.points {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+}
+
+.point {
+    width: 12px;
+    height: 12px;
+    background: white;
+    opacity: 0.4;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.point.actif {
+    opacity: 1;
+}
+
+/*----------------- fin section heros------------------ */
+
+/*----------------- classes utiles------------------ */
+
+.titre-section{
+    text-transform: uppercase;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 0;
+    background-color: white;
+}
+
+/*----------------- fin classes utiles------------------ */
+
+/*----------------- section identite------------------ */
+
+.identite{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 0 15px;
+    background-color: var(--couleur-bg-identite);
+}
+
+.identite .image-identite{
+    width: 40%;
+}
+
+.identite .image-identite img{
+    width: 100%;
+    height: auto;
+}
+
+.identite .card-identite{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 2rem;
+    gap: 3rem;
+    width: 55%;
+}
+
+.identite .card-identite h3{
+    color: var(--couleur-titre-identite);
+    font-family: var(--golos-text);
+    font-weight: semibold;
+    font-size: clamp(2rem, 2vw, 4rem);
+    white-space: nowrap;
+}
+
+.identite .card-identite p{
+    color: var(--couleur-titre-identite);
+    font-family: var(--poppins);
+    font-weight: semibold;
+    text-align: center;
+}
+
+.identite .card-identite button{
+    border: none;
+    outline: none;
+    width: 15rem;
+    height: 3.5rem;
+    border-radius: 20px;
+    font-family: var(--poppins);
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    background-color: var(--couleur-texte-header);
+    cursor: pointer;
+    transition: all .2s ease;
+
+}
+
+.identite .card-identite button:hover{
+    background-color: #F5AA4F;
+    color: var(--couleur-marron-pur);
+    transform: scale(0.9);
+}
+
+/*----------------- fin section identite------------------ */
+
+/*----------------- section nourritures------------------ */
+
+/* ---- TITRES CATÉGORIES ---- */
+
+.section-entree{
+    background-color: #FFF6EF;
+}
+
+.section-dessert{
+    background-color: #FFE7E7;
+}
+
+.categorie {
+    padding: 2rem;
+    margin-bottom: 35px;
+}
+
+.categorie-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(to right, #ffe7df, var(--couleur-texte-header));
+    padding: 13px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.categorie-header h3 {
+    font-family: var(--golos-text);
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--couleur-texte-header);
+}
+
+.categorie-header .fleche-scroll {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.categorie-header .fleche {
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+/* ---- LIGNE DE CARDS ---- */
+.ligne-cards {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding-left: 5px;
+    scroll-behavior: smooth;
+}
+
+.ligne-cards::-webkit-scrollbar {
+    display: none;
+}
+
+/* ---- CARDS ---- */
+.card {
+    position: relative;
+    width: 20rem;
+    background: transparent;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    border: 2px solid var(--couleur-texte-header);
+    white-space: nowrap;
+}
+
+
+.card button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    background-color: var(--couleur-texte-header);
+    font-family: var(--poppins);
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-align: center;
+    width: 50%;
+    height: 3rem;
+    display: none;
+    border: none;
+    border-radius: 20px;
+    outline: none;
+    transition: opacity .4s ease;
+    z-index: 20;
+    cursor: pointer;
+}
+
+.card button:hover{
+    background-color: #F5AA4F;
+    color: var(--couleur-marron-pur);
+    width: 48%;
+}
+
+.card:hover button {
+    display: block;
+}
+
+.card img {
+    width: 100%;
+    min-width: 300px;
+    height: auto;
+    border-radius: 12px;
+    border-bottom: 1px solid var(--couleur-texte-header);
+    transition: transform .4s ease;
+}
+
+.card:hover img {
+    filter: brightness(0.4);
+}
+
+
+.card h5 {
+    padding: 10px;
+    font-size: 15px;
+    font-family: var(--poppins);
+    color: var(--couleur-texte-header);
+    background-color: white;
+}
+
+.card span {
+    background: var(--couleur-texte-header);
+    color: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    display: inline-block;
+    font-size: 18px;
+    width: 100%;
+    font-family: var(--poppins);
+    font-weight: bold;
+}
+
+
+/*----------------- fin section nourritures------------------ */
+
+/*-----------------section avis clients------------------ */
+
+
+.avisClients {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-color: var(--couleur-bg-avis);
+    height: auto;
+}
+
+.liste-avis {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+    height: auto;
+    padding: 40px 20px;
+}
+
+.liste-avis .carte-avis {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 288px;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    padding: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.liste-avis .carte-avis:hover {
+    transform: translateY(10px);
+    box-shadow: 0 0 0 transparent;
+}
+
+.liste-avis .carte-avis .texte-avis p{
+    font-style: italic;
+}
+
+.note-avis {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    color: #F5A208;
+    font-size: 1.2rem;
+}
+
+.conteneur-btn-plus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 18rem;
+    height: auto;
+}
+
+.btn.plus{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F5A208;
+    color: #ffffff;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    font-size: 5rem;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+.btn.plus:hover {
+    background-color: transparent;
+    color: var(--couleur-marron-pur);
+}
+
+
+/* ----------------------------------------media queries--------------------------------- */
+
+@media (max-width: 800px) {
+
+    .identite{
+        flex-direction: column;
+    }
+
+    .identite .image-identite, .identite .card-identite{
+        width: 100%;
+    }
+
+    .liste-avis .carte-avis {
+        width: 288px;
+    }
+
+}
+
+/* ----------------------------------------fin media queries--------------------------------- */
+
+/*-----------------fin section avis clients------------------ */
+
+
+
+

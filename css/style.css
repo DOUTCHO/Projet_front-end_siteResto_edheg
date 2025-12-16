@@ -1,0 +1,411 @@
+@import url('https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---------------------------variables--------------------- */
+
+:root{
+    /* couleurs */
+    --couleur-fond-header: #F9F1E9;
+    --couleur-texte-header: #C14E0D;
+
+    --couleur-marron-pur: #5D2506;
+    --couleur-titre-identite: #453030;
+    --couleur-texte-principale: #D98A3B;
+    --couleur-bg-avis: #FFEECB;
+    --couleur-bg-identite: #F8C89A;
+
+    --couleur-bg-footer: #993903;
+
+    /* polices */
+
+    --poppins: "Poppins", sans-serif;
+    --open-sans: "Open Sans", sans-serif;
+    --golos-text: "Golos Text", sans-serif;
+}
+
+/* ---------------------------fin variables--------------------- */
+
+
+/* ----------------------------styles globaux---------------------------- */
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+main{
+    width: 100%;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+ul{
+    list-style: none;
+}
+
+/* ----------------------------fin styles globaux---------------------------- */
+/* ----------------------------styles des titres---------------------------- */
+
+h1{
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+}
+h2{
+    font-size: clamp(2rem, 4vw, 2.5rem);
+}
+h3{
+    font-size: clamp(1.75rem, 3.5vw, 2rem);
+}
+h4{
+    font-size: clamp(1.5rem, 3vw, 1.75rem);
+}
+h5{
+    font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+}
+h6{
+    font-size: 1rem;
+}
+
+P{
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+}
+/* ----------------------------fin styles des titres---------------------------- */
+
+/* ---------------------------header--------------------- */
+
+header{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    background-color: var(--couleur-fond-header);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+    z-index: 9999;
+    border-radius: 0 0 20px 20px;
+    margin-bottom: 5px;
+}
+
+.conteneur-header{
+    width: 100%;
+    max-width: 1280px;
+    height: 91px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    background-color: var(--couleur-fond-header);
+}
+
+.conteneur-header nav{
+    width: 495px;
+    height: 91px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 33px;
+}
+
+.conteneur-header nav ul{
+    width: 417px;
+    height: 57px;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 44px;
+    white-space: nowrap;
+}
+
+.conteneur-header nav ul li a{
+    text-decoration: none;
+}
+
+.conteneur-header nav ul li{
+    color: var(--couleur-texte-header);
+    font-size: 20px;
+    font-family: var(--poppins);
+    font-weight: medium;
+    transition: all .2s ease;
+}
+
+.conteneur-header nav ul li:hover{
+    padding: 0.5rem;
+    border-radius: 20px;
+    font-size: 17px;
+    background-color: var(--couleur-texte-header);
+    color: white;
+}
+
+
+
+.panier{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.panier i{
+    font-size: 1.5rem;
+    color: var(--couleur-texte-header);
+    cursor: pointer; 
+}
+
+.panier i:hover{
+    transform: scale(1.1);
+    color: var(--couleur-marron-pur);   
+}
+
+.panier span{
+    position: absolute;
+    top: -15px;
+    right: -5px;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 100px;
+    padding: 0.6rem;
+    background-color: rgb(235, 41, 41);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    color: var(--couleur-texte-header);
+    cursor: pointer;
+}
+
+.menu-toggle:hover{
+    color: var(--couleur-marron-pur);
+    transform: scale(0.95);
+}
+
+/* ---------------------------fin header--------------------- */
+
+/* ----------------------------styles footer---------------------------- */
+
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--couleur-bg-footer);
+    color: #ffffff;
+    padding: 13px 57px;
+    width: 100%;
+    height: auto;
+    white-space: nowrap;
+}
+
+.conteneur-footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 1280px;
+}
+
+.info-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    flex-wrap: wrap;
+    gap: 40px;
+    width: 100%;
+    max-width: 1280px;
+}
+
+/* aligne icône + texte à gauche */
+
+
+.alignCenter{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 90%;
+    gap: 10px;
+    margin: 8px auto;
+}
+
+.reseauxSociaux, .horaires, .contactFooter{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.reseauxSociaux .boxSocial i{
+    font-size: 35px;
+    transition: color 0.5s ease;
+}
+
+.fa-facebook:hover{
+    color: #3b5998;
+}
+
+.fa-whatsapp:hover{
+    color: #25D366;
+}
+
+.contactFooter i, .horaires i{
+    font-size: 22px;
+    margin-right: 10px;
+}
+
+.copyright{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+/* ----------------------nav du footer------------------------ */
+
+footer nav{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer nav ul{
+    display: flex;
+    gap: 20px;
+}
+footer nav ul li a{
+    color: #ffffff;
+    font-family: var(--poppins);
+    padding: 15px 10px;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+footer nav ul li a:hover{
+    padding: 0.5rem;
+    border-radius: 20px;
+    font-size: 17px;
+    background-color: white;
+    color: var(--couleur-texte-header);
+    font-weight: bold;
+}
+/* ----------------------fin nav du footer------------------------ */
+
+/* ----------------------------fin styles footer---------------------------- */
+
+/* ----------------------------------------media queries--------------------------------- */
+
+@media (max-width: 800px) {
+
+    /* Afficher le hamburger à droite du logo */
+
+    .menu-toggle {
+        display: block;
+        position: absolute;
+        right: 20px;
+        top: 40px;
+    }
+
+    /* Le menu est caché par défaut */
+    .mobile-menu {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        background-color: var(--couleur-fond-header);
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+        width: 100%;
+        height: auto;
+        padding: 4rem;
+        gap: 10px;
+        position: absolute;
+        top: 120%; /* met le menu juste sous le header */
+        left: 0;
+        z-index: 99999;
+    }
+
+    /* Quand on clique : il s'affiche */
+    .mobile-menu.active {
+        display: flex;
+    }
+
+    /* Le nav à l’intérieur du menu mobile */
+    .mobile-menu nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .mobile-menu nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .mobile-menu nav ul li{
+        text-align: center;
+        width: 100%;
+    }
+
+    .conteneur-header nav ul li:hover{
+        font-size: 17px;
+        background-color: #FFEECB;
+        color: var(--couleur-marron-pur);
+        border: 1px dotted var(--couleur-texte-header);
+    }
+
+    .conteneur-panier{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        padding: 10px;
+        margin-top: 10px;
+        border-radius: 20px;
+        background: var(--couleur-texte-principale);
+    }
+
+    .conteneur-panier:hover{
+        border: 1px solid var(--couleur-texte-header);
+        background: var(--couleur-fond-header);
+    }
+
+    .conteneur-panier:hover i{
+        color: var(--couleur-marron-pur);
+    }
+
+    .panier i{
+        color: white;
+    }
+
+    .panier i:hover{
+        transform: scale(1.1);
+        color: var(--couleur-marron-pur);   
+    }
+
+
+    .info-footer {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    
+}
+
+/* ----------------------------------------fin media queries--------------------------------- */
